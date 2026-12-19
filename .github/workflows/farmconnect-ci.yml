@@ -1,5 +1,4 @@
-yaml
-name:farmconnect CI
+name: farmconnect CI
 
 on:
   push:
